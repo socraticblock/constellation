@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* ============================================
+   CONSTELLATION — NIGHT SKY SCHOLAR
+   Design tokens: dark, elegant, scholarly
+   ============================================ */
+
+@theme {
+  /* Backgrounds */
+  --color-void: #0B0D13;
+  --color-surface: #12151E;
+  --color-elevated: #1A1E2A;
+  --color-parchment: #F5F0E8;
+
+  /* Text */
+  --color-text-primary: #E8E4DC;
+  --color-text-secondary: #8B8680;
+  --color-text-dim: #5A5650;
+
+  /* Category Colors */
+  --color-cat-deep-learning: #7C6FFF;
+  --color-cat-frontend: #4ADE80;
+  --color-cat-devops: #F97316;
+  --color-cat-architecture: #38BDF8;
+  --color-cat-mlops: #EC4899;
+  --color-cat-security: #EF4444;
+  --color-cat-data-science: #FBBF24;
+  --color-cat-agents: #22D3EE;
+  --color-cat-research: #A78BFA;
+  --color-cat-default: #6B7280;
+
+  /* Accents */
+  --color-accent: #7C6FFF;
+  --color-gold: #DAA520;
+  --color-edge-gap: #F97316;
+
+  /* Depth colors */
+  --color-depth-encountered: #4B5563;
+  --color-depth-studied: #6B7280;
+  --color-depth-applied: #7C6FFF;
+  --color-depth-mastered: #DAA520;
+  --color-depth-taught: #F97316;
+
+  /* Typography */
+  --font-heading: 'Cinzel', 'Times New Roman', serif;
+  --font-body: 'Cormorant Garamond', Georgia, serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-void);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  color: var(--color-text-primary);
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+/* Links */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #9B8AFF;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-text-dim);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary);
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(124, 111, 255, 0.3);
+  color: var(--color-text-primary);
+}
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
